@@ -1,0 +1,26 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+.venv/
+venv/
+.env
+
+# 模型和数据
+*.pt
+*.onnx
+*.mlmodel
+*.tflite
+data/*.npy
+data/*.mp4
+
+# 输出
+outputs/*.mp4
+outputs/*.json
+
+# IDE
+.vscode/
+.idea/
+.DS_Store
